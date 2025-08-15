@@ -1,0 +1,87 @@
+#main {
+    margin: auto;
+    width: 600px;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#gameContainer {
+    border: 1px solid #999;
+    width: 400px;
+    height: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+#gameContainer .gameCell {
+    width: calc(25% - 4px);
+    height: calc(25% - 4px);
+    background-color: #CCC;
+    border: 2px solid #999;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+}
+
+#gameContainer .gameCell.filled {
+    background-color: #000000;
+    color: white;
+}
+
+#gameContainer .gameCell.numberClass_2 {
+    background-color: #8ffd8f;
+    color: #000;
+}
+
+#gameContainer .gameCell.numberClass_4 {
+    background-color: #3f971b;
+    color: #000;
+}
+
+#gameContainer .gameCell.numberClass_8 {
+    background-color: #23efca;
+    color: #000;
+}
+
+#gameContainer .gameCell.numberClass_16 {
+    background-color: #f1e2b6;
+    color: #000;
+}
+
+#gameContainer .gameCell.numberClass_32 {
+    background-color: #f1e2b6;
+    color: #000;
+}
+
+#gameContainer .gameCell.numberClass_64 {
+    background-color: #fdce3e;
+    color: #000;
+}
+
+#gameContainer .gameCell.numberClass_128 {
+    background-color: #ff890d;
+    color: #000;
+}
+
+#gameContainer .gameCell.numberClass_256 {
+    background-color: #b85f01;
+    color: #000;
+}
+
+#gameContainer .gameCell.numberClass_512 {
+    background-color: #fa4f29;
+    color: #000;
+}
+
+#gameContainer .gameCell.numberClass_1024 {
+    background-color: #ff2222;
+    color: #000;
+}
+
+#gameContainer .gameCell .displayNumber {
+    font-size: 32px;
+}
